@@ -1,0 +1,13 @@
+{
+    "timestamp": "2026-06-05 06:14:47",
+    "district": "Dha Lahore",
+    "before_image": "dha_lahore_before_2016.tif",
+    "after_image": "dha_lahore_after_2024.tif",
+    "year_before": 2016,
+    "year_after": 2024,
+    "changed_area_km2": 16.1624,
+    "change_pct": 4.346,
+    "n_clusters": 256,
+    "pixel_size_m": 10.0,
+    "primary_direction": "SE"
+}
